@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rialo Space War</title>
+</head>
+<body>
+    <div id="main-play-area">
+        <!-- Game UI -->
+        <div class="game-ui" style="display: none;">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="lives">Lives: <span id="lives">3</span></div>
+            <div class="level">Level: <span id="level">1</span></div>
+        </div>
+
+        <!-- Player Ship -->
+        <img class="player-shooter" src="./img/hero1.png" alt="hero">
+        
+        <!-- Start Screen -->
+        <h2 class="game-instructions">
+            Wellcome Rialo Space War!!!
+        </h2>
+        <br>
+        <h4 class="game-instructions">
+            <br>
+
+            <small>Use ↑↓ to move, SPACE to shoot</small>
+        </h4>
+        <div class="start-button">
+            <h1>START</h1>
+        </div>
+
+        <!-- Touch Controls for Mobile -->
+        <div class="touch-controls" style="display: none;">
+            <div class="touch-button" id="up-btn">↑</div>
+            <div class="touch-button" id="shoot-btn">⚡</div>
+            <div class="touch-button" id="down-btn">↓</div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div class="game-over-screen" style="display: none;">
+            <h1>GAME OVER</h1>
+            <h2>Final Score: <span id="final-score">0</span></h2>
+            <button class="restart-button">Play Again</button>
+        </div>
+    </div>
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
